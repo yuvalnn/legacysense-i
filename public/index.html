@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LegacySense i - IBM i MSGW First Responder</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>🔍 LegacySense i</h1>
+            <p class="subtitle">IBM i MSGW First Responder - Powered by IBM Bob</p>
+        </header>
+
+        <!-- Value Proposition -->
+        <div class="value-prop">
+            <div class="time-comparison">
+                <div class="time-box without-bob">
+                    <div class="time-label">Without Bob</div>
+                    <div class="time-value">20-40 min</div>
+                    <div class="time-desc">Manual investigation</div>
+                </div>
+                <div class="arrow">→</div>
+                <div class="time-box with-bob">
+                    <div class="time-label">With Bob</div>
+                    <div class="time-value"><60 sec</div>
+                    <div class="time-desc">Automated analysis</div>
+                </div>
+                <div class="savings">
+                    <strong>95%+</strong> time saved
+                </div>
+            </div>
+        </div>
+
+        <!-- Controls -->
+        <div class="controls">
+            <button id="startBtn" class="btn btn-primary">Start Investigation</button>
+            <button id="resetBtn" class="btn btn-secondary" disabled>Reset</button>
+        </div>
+
+        <!-- Investigation Steps -->
+        <div id="investigation" class="investigation hidden">
+            <!-- Steps will be dynamically added here -->
+        </div>
+
+        <!-- Conclusion -->
+        <div id="conclusion" class="conclusion hidden">
+            <!-- Conclusion will be dynamically added here -->
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Demo using mock data only - No real IBM i connection</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
