@@ -1,0 +1,15 @@
+{
+  "jobs": [
+    {
+      "jobName": "ORDPRC",
+      "jobUser": "QUSER",
+      "jobNumber": "123456",
+      "jobStatus": "MSGW",
+      "jobType": "BATCH",
+      "subsystem": "QBATCH",
+      "currentUser": "QUSER",
+      "functionType": "PGM",
+      "function": "ORDUPD"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "jobName": "ORDPRC",
+  "jobUser": "QUSER",
+  "jobNumber": "123456",
+  "callStack": [
+    {
+      "level": 1,
+      "program": "ORDUPD",
+      "library": "MYLIB",
+      "statement": "145",
+      "procedure": "ORDUPD",
+      "instructionNumber": "0234"
+    },
+    {
+      "level": 2,
+      "program": "ORDCTL",
+      "library": "MYLIB",
+      "statement": "89",
+      "procedure": "ProcessOrder",
+      "instructionNumber": "0156"
+    },
+    {
+      "level": 3,
+      "program": "ORDMAIN",
+      "library": "MYLIB",
+      "statement": "45",
+      "procedure": "ORDMAIN",
+      "instructionNumber": "0078"
+    },
+    {
+      "level": 4,
+      "program": "QCMD",
+      "library": "QSYS",
+      "statement": "1",
+      "procedure": "QCMD",
+      "instructionNumber": "0001"
+    }
+  ]
+}

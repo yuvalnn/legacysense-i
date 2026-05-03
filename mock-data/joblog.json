@@ -1,0 +1,58 @@
+{
+  "jobName": "ORDPRC",
+  "jobUser": "QUSER",
+  "jobNumber": "123456",
+  "messages": [
+    {
+      "messageId": "CPC1221",
+      "severity": 0,
+      "timestamp": "2026-05-03T08:15:23.000Z",
+      "fromProgram": "QWTCHGJB",
+      "text": "Job ORDPRC/QUSER/123456 submitted."
+    },
+    {
+      "messageId": "CPC1124",
+      "severity": 0,
+      "timestamp": "2026-05-03T08:15:24.000Z",
+      "fromProgram": "QWTCHGJB",
+      "text": "Job ORDPRC/QUSER/123456 started."
+    },
+    {
+      "messageId": "CPF9898",
+      "severity": 10,
+      "timestamp": "2026-05-03T08:15:25.000Z",
+      "fromProgram": "ORDUPD",
+      "text": "Processing order 12345 for customer ACME001"
+    },
+    {
+      "messageId": "CPF5027",
+      "severity": 30,
+      "timestamp": "2026-05-03T08:15:26.000Z",
+      "fromProgram": "ORDUPD",
+      "fromStatement": "145",
+      "toProgram": "ORDUPD",
+      "text": "Record lock not obtained for file ORDMAST in library MYLIB.",
+      "secondLevelText": "The record lock could not be obtained because another job or process has the record locked. The operation being performed requires exclusive use of the record."
+    },
+    {
+      "messageId": "CPF5027",
+      "severity": 30,
+      "timestamp": "2026-05-03T08:15:27.000Z",
+      "fromProgram": "ORDUPD",
+      "fromStatement": "145",
+      "toProgram": "ORDUPD",
+      "text": "Record lock not obtained for file ORDMAST in library MYLIB.",
+      "secondLevelText": "The record lock could not be obtained because another job or process has the record locked. The operation being performed requires exclusive use of the record."
+    },
+    {
+      "messageId": "CPF5027",
+      "severity": 30,
+      "timestamp": "2026-05-03T08:15:28.000Z",
+      "fromProgram": "ORDUPD",
+      "fromStatement": "145",
+      "toProgram": "ORDUPD",
+      "text": "Record lock not obtained for file ORDMAST in library MYLIB.",
+      "secondLevelText": "The record lock could not be obtained because another job or process has the record locked. The operation being performed requires exclusive use of the record."
+    }
+  ]
+}
