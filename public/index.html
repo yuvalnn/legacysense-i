@@ -14,40 +14,42 @@
             <p class="subtitle">IBM i MSGW First Responder - Powered by IBM Bob</p>
         </header>
 
-        <!-- Value Proposition -->
-        <div class="value-prop">
-            <div class="time-comparison">
-                <div class="time-box without-bob">
-                    <div class="time-label">Without Bob</div>
-                    <div class="time-value">20-40 min</div>
-                    <div class="time-desc">Manual investigation</div>
-                </div>
-                <div class="arrow">→</div>
-                <div class="time-box with-bob">
-                    <div class="time-label">With Bob</div>
-                    <div class="time-value"><60 sec</div>
-                    <div class="time-desc">Automated analysis</div>
-                </div>
-                <div class="savings">
-                    <strong>95%+</strong> time saved
+        <!-- System Status -->
+        <div class="system-status">
+            <div class="status-header">
+                <strong>System Status</strong>
+                <span class="status-indicator">● Active</span>
+            </div>
+            <div class="jobs-list">
+                <div class="job-item msgw" onclick="selectJob('ORDPRC/QUSER/123456')">
+                    <span class="job-name">ORDPRC/QUSER/123456</span>
+                    <span class="job-status">MSGW</span>
                 </div>
             </div>
         </div>
 
-        <!-- Controls -->
-        <div class="controls">
-            <button id="startBtn" class="btn btn-primary">Start Investigation</button>
-            <button id="resetBtn" class="btn btn-secondary" disabled>Reset</button>
-        </div>
-
-        <!-- Investigation Steps -->
-        <div id="investigation" class="investigation hidden">
-            <!-- Steps will be dynamically added here -->
-        </div>
-
-        <!-- Conclusion -->
-        <div id="conclusion" class="conclusion hidden">
-            <!-- Conclusion will be dynamically added here -->
+        <!-- Investigation Console -->
+        <div class="console">
+            <div class="console-header">
+                <span>Investigation Console</span>
+                <button id="clearBtn" class="btn-clear" onclick="clearConsole()">Clear</button>
+            </div>
+            <div id="consoleOutput" class="console-output">
+                <div class="console-line system">
+                    <span class="prompt">system:</span>
+                    <span class="text">LegacySense i ready. Type a command or click a job above to investigate.</span>
+                </div>
+            </div>
+            <div class="console-input-container">
+                <span class="prompt">you:</span>
+                <input 
+                    type="text" 
+                    id="consoleInput" 
+                    class="console-input" 
+                    placeholder="Type 'investigate job 123456' or 'help'"
+                    autocomplete="off"
+                />
+            </div>
         </div>
 
         <!-- Footer -->
